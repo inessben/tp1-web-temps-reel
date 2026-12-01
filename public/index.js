@@ -20,7 +20,7 @@ function renderProducts(products) {
   list.replaceChildren();
   for (const product of products) {
     const item = document.createElement("li");
-    item.textContent = `${product.name} — stock : ${product.stock}`;
+    item.textContent = `${product.name} | stock : ${product.stock}`;
     list.append(item);
   }
 }
@@ -33,7 +33,7 @@ function renderOrders(orders) {
     const link = document.createElement("a");
     link.href = `/order.html?id=${order.id}`;
     link.textContent = "suivre";
-    item.textContent = `Commande ${order.id} — ${STATUS_LABELS[order.status]} (produit ${order.productId}, quantité ${order.quantity}) `;
+    item.textContent = `Commande ${order.id} | ${STATUS_LABELS[order.status]} (produit ${order.productId}, quantité ${order.quantity}) `;
     item.append(link);
     list.append(item);
   }
@@ -44,7 +44,7 @@ function fillSelect(select, items, label) {
   for (const item of items) {
     const option = document.createElement("option");
     option.value = String(item.id);
-    option.textContent = `${label} ${item.id} — ${item.name}`;
+    option.textContent = `${label} ${item.id} | ${item.name}`;
     select.append(option);
   }
 }
