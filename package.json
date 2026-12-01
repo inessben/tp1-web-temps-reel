@@ -1,0 +1,21 @@
+{
+  "name": "tp1-web-temps-reel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Suivi de commandes en direct (SSE) - TP note 1",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "node-json-db": "2.5.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
